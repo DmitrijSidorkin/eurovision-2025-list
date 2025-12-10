@@ -1,0 +1,13 @@
+.card {
+  background-color: rgba(12, 12, 12, 0.986);
+  padding: 20px 50px 30px;
+  color: white;
+  position: relative;
+  border: 5px solid rgb(117, 6, 6);
+}
+.buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 5px 60px;
+}

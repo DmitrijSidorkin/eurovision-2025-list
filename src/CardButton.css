@@ -1,0 +1,11 @@
+.entry-button {
+  background-color: rgb(117, 6, 6);
+  width: 300px;
+  font-size: 20px;
+  font-weight: 700;
+  border: solid 3px rgb(117, 6, 6);
+}
+.entry-button:hover {
+  background-color: rgb(168, 10, 10);
+  border-color: rgb(255, 255, 255);
+}
